@@ -1,0 +1,60 @@
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --text: #111111;
+  --muted: #5f5f5f;
+  --bg-page: #f5f5f5;
+  --bg-subtle: #ececec;
+  --card: #ffffff;
+  --card-strong: #ffffff;
+  --card-soft: #f1f1f1;
+  --line: #dddddd;
+  --line-strong: #c8c8c8;
+  --chip: #eeeeee;
+  --chip-active: #1b1b1b;
+  --chip-active-text: #ffffff;
+  --overlay: rgba(0, 0, 0, 0.46);
+  --glass-surface: rgba(255, 255, 255, 0.68);
+  --glass-surface-strong: rgba(255, 255, 255, 0.8);
+  --glass-surface-soft: rgba(255, 255, 255, 0.52);
+  --glass-border: rgba(224, 224, 224, 0.88);
+  --glass-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+  --glass-blur: 12px;
+}
+
+:root:not([data-theme]) .cinema-stage,
+:root[data-theme="light"] .cinema-stage {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.16), transparent 46%),
+    radial-gradient(circle at 80% 0%, rgba(130, 130, 130, 0.12), transparent 42%),
+    rgba(21, 21, 21, 0.84);
+}
+
+:root:not([data-theme]) .ambient-mode .cinema-stage,
+:root[data-theme="light"] .ambient-mode .cinema-stage {
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 0 0 1px rgba(140, 140, 140, 0.2),
+    0 0 36px rgba(160, 160, 160, 0.2);
+}
+
+:root:not([data-theme]) .backend-status-pill.online,
+:root:not([data-theme]) .backend-status-pill.demo,
+:root:not([data-theme]) .backend-status-pill.offline,
+:root:not([data-theme]) .backend-status-pill.checking,
+:root[data-theme="light"] .backend-status-pill.online,
+:root[data-theme="light"] .backend-status-pill.demo,
+:root[data-theme="light"] .backend-status-pill.offline,
+:root[data-theme="light"] .backend-status-pill.checking {
+  color: #2b2b2b;
+  border-color: #bdbdbd;
+  background: #f0f0f0;
+}
+
+:root:not([data-theme]) .yt-brand-icon,
+:root[data-theme="light"] .yt-brand-icon {
+  background: #101010;
+}
